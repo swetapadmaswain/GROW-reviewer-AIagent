@@ -1,0 +1,184 @@
+{
+  "timestamp": "2026-05-10T06:21:29.996Z",
+  "summary": {
+    "totalReviews8Weeks": 75,
+    "totalReviews10Weeks": 98,
+    "processingTime8Weeks": 1921,
+    "processingTime10Weeks": 1958,
+    "overallStats": {
+      "totalReviews": 98,
+      "dateRange": {
+        "earliest": "2026-03-01T06:21:29.991Z",
+        "latest": "2026-05-10T06:21:29.993Z"
+      },
+      "sourceDistribution": {
+        "app_store": 48,
+        "play_store": 50
+      },
+      "weeklyAverages": [
+        {
+          "week": "2026-W10",
+          "count": 13,
+          "avgRating": 2.69
+        },
+        {
+          "week": "2026-W09",
+          "count": 10,
+          "avgRating": 2.7
+        },
+        {
+          "week": "2026-W08",
+          "count": 6,
+          "avgRating": 1.83
+        },
+        {
+          "week": "2026-W07",
+          "count": 12,
+          "avgRating": 2.42
+        },
+        {
+          "week": "2026-W06",
+          "count": 8,
+          "avgRating": 3.38
+        },
+        {
+          "week": "2026-W05",
+          "count": 14,
+          "avgRating": 3.57
+        },
+        {
+          "week": "2026-W04",
+          "count": 10,
+          "avgRating": 2.7
+        },
+        {
+          "week": "2026-W03",
+          "count": 5,
+          "avgRating": 2.8
+        },
+        {
+          "week": "2026-W02",
+          "count": 7,
+          "avgRating": 3.14
+        },
+        {
+          "week": "2026-W01",
+          "count": 13,
+          "avgRating": 3.77
+        }
+      ]
+    }
+  },
+  "weeklyBreakdown8Weeks": [
+    {
+      "week": "Week 8",
+      "fetched": 6,
+      "stored": 6,
+      "skipped": 0
+    },
+    {
+      "week": "Week 7",
+      "fetched": 12,
+      "stored": 12,
+      "skipped": 0
+    },
+    {
+      "week": "Week 6",
+      "fetched": 8,
+      "stored": 8,
+      "skipped": 0
+    },
+    {
+      "week": "Week 5",
+      "fetched": 14,
+      "stored": 14,
+      "skipped": 0
+    },
+    {
+      "week": "Week 4",
+      "fetched": 10,
+      "stored": 10,
+      "skipped": 0
+    },
+    {
+      "week": "Week 3",
+      "fetched": 5,
+      "stored": 5,
+      "skipped": 0
+    },
+    {
+      "week": "Week 2",
+      "fetched": 7,
+      "stored": 7,
+      "skipped": 0
+    },
+    {
+      "week": "Week 1",
+      "fetched": 13,
+      "stored": 13,
+      "skipped": 0
+    }
+  ],
+  "weeklyBreakdown10Weeks": [
+    {
+      "week": "Week 10",
+      "fetched": 13,
+      "stored": 13,
+      "skipped": 0
+    },
+    {
+      "week": "Week 9",
+      "fetched": 10,
+      "stored": 10,
+      "skipped": 0
+    },
+    {
+      "week": "Week 8",
+      "fetched": 6,
+      "stored": 6,
+      "skipped": 0
+    },
+    {
+      "week": "Week 7",
+      "fetched": 12,
+      "stored": 12,
+      "skipped": 0
+    },
+    {
+      "week": "Week 6",
+      "fetched": 8,
+      "stored": 8,
+      "skipped": 0
+    },
+    {
+      "week": "Week 5",
+      "fetched": 14,
+      "stored": 14,
+      "skipped": 0
+    },
+    {
+      "week": "Week 4",
+      "fetched": 10,
+      "stored": 10,
+      "skipped": 0
+    },
+    {
+      "week": "Week 3",
+      "fetched": 5,
+      "stored": 5,
+      "skipped": 0
+    },
+    {
+      "week": "Week 2",
+      "fetched": 7,
+      "stored": 7,
+      "skipped": 0
+    },
+    {
+      "week": "Week 1",
+      "fetched": 13,
+      "stored": 13,
+      "skipped": 0
+    }
+  ]
+}

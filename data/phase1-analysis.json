@@ -1,0 +1,42 @@
+{
+  "timestamp": "2026-05-10T10:05:49.002Z",
+  "dataSummary": {
+    "totalReviews": 50,
+    "avgRating": "2.70",
+    "avgTextLength": "88",
+    "avgWordCount": "12.6"
+  },
+  "themeDistribution": {
+    "Pricing & Value": 7,
+    "Sync & Integration": 5,
+    "Bugs & Crashes": 5,
+    "Security & Privacy": 8,
+    "Features & Functionality": 8,
+    "Onboarding & Ease of Use": 5,
+    "User Interface & Design": 3,
+    "Customer Support": 4,
+    "Performance & Speed": 5
+  },
+  "ratingDistribution": {
+    "1": 12,
+    "2": 12,
+    "3": 12,
+    "4": 7,
+    "5": 7
+  },
+  "strategy": {
+    "themeClustering": "semantic_similarity_with_confidence_scoring",
+    "sentimentAnalysis": "hybrid_rating_llm_approach",
+    "quoteSelection": "helpfulness_weighted_diverse_sampling",
+    "actionGeneration": "negative_theme_prioritized_specific_items",
+    "summaryGeneration": "structured_250_word_limit"
+  },
+  "recommendations": {
+    "maxThemes": 5,
+    "minThemeSize": 3,
+    "confidenceThreshold": 0.7,
+    "batchSize": 15,
+    "maxQuoteLength": 50,
+    "maxSummaryWords": 250
+  }
+}

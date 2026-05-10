@@ -1,0 +1,50 @@
+{
+  "name": "ai-review-agent",
+  "version": "1.0.0",
+  "description": "AI agent for processing app store reviews and generating weekly pulse reports using MCP",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage",
+    "lint": "eslint src/**/*.ts",
+    "lint:fix": "eslint src/**/*.ts --fix",
+    "typecheck": "tsc --noEmit",
+    "mcp:review-server": "ts-node src/mcp/review-server.ts",
+    "mcp:docs-server": "ts-node src/mcp/docs-server.ts",
+    "mcp:email-server": "ts-node src/mcp/email-server.ts"
+  },
+  "keywords": ["ai", "reviews", "mcp", "automation"],
+  "author": "AI Review Agent Team",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.4.0",
+    "groq-sdk": "^0.3.0",
+    "openai": "^4.24.0",
+    "sqlite3": "^5.1.6",
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1",
+    "winston": "^3.11.0",
+    "joi": "^17.11.0",
+    "node-cron": "^3.0.3",
+    "express": "^4.18.2",
+    "node-fetch": "^3.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@types/jest": "^29.5.5",
+    "@types/pg": "^8.10.7",
+    "@types/express": "^4.17.20",
+    "@typescript-eslint/eslint-plugin": "^6.7.4",
+    "@typescript-eslint/parser": "^6.7.4",
+    "eslint": "^8.50.0",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.1",
+    "ts-node": "^10.9.1",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.2.2"
+  }
+}
