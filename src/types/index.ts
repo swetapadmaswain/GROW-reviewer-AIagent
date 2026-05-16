@@ -21,7 +21,7 @@ export interface Theme {
   sentiment: 'positive' | 'negative' | 'neutral';
   priority: number;
   keywords: string[];
-  confidence: number;
+  confidence?: number;
   createdAt: Date;
   updatedAt: Date;
 }

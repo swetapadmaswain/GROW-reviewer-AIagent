@@ -1,0 +1,12 @@
+node_modules
+.env
+dist/
+logs/
+*.js
+!analyze-phase1-data.js
+!check-groq-key.js
+!test-*.js
+!debug-*.js
+!run-*.js
+!download-*.js
+!jest.config.js
